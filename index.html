@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Site GET API</title>
+</head>
+<body>
+    <div class="consulta">
+        <h1>OLIVEIRA CONSULTAS</h1>
+        <h3>DIGITE O CEP:</h3>
+        <input type="text" name="cep" id="consultarcep" placeholder="Digite o CEP (somente números)" maxlength="8" inputmode="numeric">
+        <br>
+        <button id="consultarbotao">Consultar</button>
+    </div>
+
+    <div class="resultado">
+        <h1>RESULTADO</h1>
+        <div id="resultadoplaces">
+        </div>
+        <div id="mensagem" role="status" aria-live="polite"></div>
+        <div id="spinner" class="hidden" aria-hidden="true"></div>
+    </div>
+</body>
+    <script src="script.js"></script>
+</html>
